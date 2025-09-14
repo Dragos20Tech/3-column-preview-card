@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon-32x32.png" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>3 Column Preview Card Component</title>
+  </head>
+  <body class="bg-transparentWhite">
+    <!-- Global Container -->
+    <div class="flex flex-col items-center justify-center min-h-screen">
+      <!-- Card/Inner Flex Container -->
+      <div
+        class="max-w-xs my-20 flex flex-col md:flex-row bg-white rounded-xl shadow-lg overflow-hidden md:max-w-4xl md:my-0"
+      >
+        <!-- Card 1 -->
+        <div class="bg-Gold flex flex-col p-12 space-y-6">
+          <img src="images/icon-sedans.svg" alt="Sedans Icon" class="w-16" />
+          <h2 class="text-4xl uppercase font-semibold font-serif text-transparentWhite">
+            Sedans
+          </h2>
+          <p class="text-sm text-transparentWhite opacity-75 md:pb-14">
+            Choose a sedan for its affordability and excellent fuel economy.
+            Ideal for cruising in the city or on your next road trip.
+          </p>
+          <button
+            class="bg-white text-Gold w-2/3 rounded-full py-3 px-3 hover:bg-Gold hover:text-white hover:outline-none hover:ring-2 hover:ring-white transition duration-200 ease-in-out md:w-3/4"
+          >
+            Learn More
+          </button>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-darkCyan flex flex-col p-12 space-y-6">
+          <img src="images/icon-suvs.svg" alt="SUVs Icon" class="w-16" />
+          <h2 class="text-4xl uppercase font-semibold font-serif text-transparentWhite">
+            SUVs
+          </h2>
+          <p class="text-sm text-transparentWhite opacity-75 md:pb-14">
+            Take an SUV for its spacious interior, power, and versatility.
+            Perfect for your next family vacation and off-road adventures.
+          </p>
+          <button
+            class="bg-white text-darkCyan w-2/3 rounded-full py-3 px-3 hover:bg-darkCyan hover:text-white hover:outline-none hover:ring-2 hover:ring-white transition duration-200 ease-in-out md:w-3/4"
+          >
+            Learn More
+          </button>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-darkGreen flex flex-col p-12 space-y-6">
+          <img src="images/icon-luxury.svg" alt="Luxury Icon" class="w-16" />
+          <h2 class="text-4xl uppercase font-semibold font-serif text-transparentWhite">
+            Luxury
+          </h2>
+          <p class="text-sm text-transparentWhite opacity-75 md:pb-14">
+            Cruise in the best car brands without the bloated prices. Enjoy the
+            enhanced comfort of a luxury rental and arrive in style.
+          </p>
+          <button
+            class="bg-white text-darkGreen w-2/3 rounded-full py-3 px-3 hover:bg-darkGreen hover:text-white hover:outline-none hover:ring-2 hover:ring-white transition duration-200 ease-in-out md:w-3/4"
+          >
+            Learn More
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
